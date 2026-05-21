@@ -64,7 +64,7 @@ suspicious_ips = len(alerts)
 try:
     os.makedirs("reports", exist_ok=True)
 
-    with open("reports/sample_report.json", "w") as file:
+    with open("reports/report.json", "w") as file:
         json.dump(alerts, file, indent=4)
 
 except PermissionError:
